@@ -8,19 +8,19 @@
         }
       },
       {
-        "name": "Jingle Bell Rock",
-        "artist": {
-          "name": "Bobby Helms"
-        }
-      },
-      {
         "name": "Last Christmas",
         "artist": {
           "name": "Wham!"
         }
       },
       {
-        "name": "Rockin' Around the Christmas Tree",
+        "name": "Jingle Bell Rock",
+        "artist": {
+          "name": "Bobby Helms"
+        }
+      },
+      {
+        "name": "Rockin' Around The Christmas Tree",
         "artist": {
           "name": "Brenda Lee"
         }
@@ -38,12 +38,6 @@
         }
       },
       {
-        "name": "Choosin' Texas",
-        "artist": {
-          "name": "Ella Langley"
-        }
-      },
-      {
         "name": "Underneath the Tree",
         "artist": {
           "name": "Kelly Clarkson"
@@ -56,12 +50,6 @@
         }
       },
       {
-        "name": "Let It Snow! Let It Snow! Let It Snow!",
-        "artist": {
-          "name": "Dean Martin"
-        }
-      },
-      {
         "name": "The Christmas Song (Merry Christmas To You)",
         "artist": {
           "name": "Nat King Cole"
@@ -71,6 +59,12 @@
         "name": "Feliz Navidad",
         "artist": {
           "name": "José Feliciano"
+        }
+      },
+      {
+        "name": "Let It Snow! Let It Snow! Let It Snow!",
+        "artist": {
+          "name": "Dean Martin"
         }
       },
       {
@@ -92,12 +86,6 @@
         }
       },
       {
-        "name": "Boston",
-        "artist": {
-          "name": "STELLA LEFTY"
-        }
-      },
-      {
         "name": "Jingle Bells",
         "artist": {
           "name": "Frank Sinatra"
@@ -110,27 +98,9 @@
         }
       },
       {
-        "name": "stupid song",
-        "artist": {
-          "name": "Olivia Rodrigo"
-        }
-      },
-      {
-        "name": "Housewife",
-        "artist": {
-          "name": "Tate McRae"
-        }
-      },
-      {
         "name": "Run Rudolph Run",
         "artist": {
           "name": "Chuck Berry"
-        }
-      },
-      {
-        "name": "Santa Baby",
-        "artist": {
-          "name": "Eartha Kitt"
         }
       },
       {
@@ -140,9 +110,9 @@
         }
       },
       {
-        "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+        "name": "Boston",
         "artist": {
-          "name": "Justice / Tame Impala / SZA / Grand Theft Auto VI"
+          "name": "STELLA LEFTY"
         }
       },
       {
@@ -152,27 +122,9 @@
         }
       },
       {
-        "name": "Nicole Kidman",
+        "name": "Santa Baby",
         "artist": {
-          "name": "ADÉLA"
-        }
-      },
-      {
-        "name": "BbY WOW",
-        "artist": {
-          "name": "KAROL G / Judeline / Rusowsky"
-        }
-      },
-      {
-        "name": "Blue Christmas",
-        "artist": {
-          "name": "Elvis Presley"
-        }
-      },
-      {
-        "name": "Stop The Wedding!",
-        "artist": {
-          "name": "Ashe"
+          "name": "Eartha Kitt"
         }
       },
       {
@@ -182,27 +134,15 @@
         }
       },
       {
-        "name": "Patient Zero",
+        "name": "Blue Christmas",
         "artist": {
-          "name": "Taylor Swift"
+          "name": "Elvis Presley"
         }
       },
       {
-        "name": "Last Thing You Need (from GTAVI: The Album)",
+        "name": "Housewife",
         "artist": {
-          "name": "Morgan Wallen / Grand Theft Auto VI"
-        }
-      },
-      {
-        "name": "Jaded",
-        "artist": {
-          "name": "Koe Wetzel / Ella Langley"
-        }
-      },
-      {
-        "name": "Please Come Home for Christmas",
-        "artist": {
-          "name": "Eagles"
+          "name": "Tate McRae"
         }
       },
       {
@@ -212,9 +152,21 @@
         }
       },
       {
+        "name": "stupid song",
+        "artist": {
+          "name": "Olivia Rodrigo"
+        }
+      },
+      {
         "name": "Christmas Time Is Here",
         "artist": {
           "name": "The Vince Guaraldi Trio"
+        }
+      },
+      {
+        "name": "Nicole Kidman",
+        "artist": {
+          "name": "ADÉLA"
         }
       },
       {
@@ -230,9 +182,87 @@
         }
       },
       {
+        "name": "Stop The Wedding!",
+        "artist": {
+          "name": "Ashe"
+        }
+      },
+      {
+        "name": "BbY WOW",
+        "artist": {
+          "name": "KAROL G / Judeline / Rusowsky"
+        }
+      },
+      {
+        "name": "Please Come Home for Christmas",
+        "artist": {
+          "name": "Eagles"
+        }
+      },
+      {
         "name": "Holly Jolly Christmas",
         "artist": {
           "name": "Michael Bublé"
+        }
+      },
+      {
+        "name": "Last Thing You Need",
+        "artist": {
+          "name": "Morgan Wallen"
+        }
+      },
+      {
+        "name": "Patient Zero",
+        "artist": {
+          "name": "Taylor Swift"
+        }
+      },
+      {
+        "name": "Snowman",
+        "artist": {
+          "name": "Sia"
+        }
+      },
+      {
+        "name": "Little Saint Nick",
+        "artist": {
+          "name": "The Beach Boys"
+        }
+      },
+      {
+        "name": "You're a Mean One, Mr Grinch",
+        "artist": {
+          "name": "Thurl Ravenscroft"
+        }
+      },
+      {
+        "name": "Happy Holiday / The Holiday Season",
+        "artist": {
+          "name": "Andy Williams"
+        }
+      },
+      {
+        "name": "Winter Wonderland",
+        "artist": {
+          "name": "Darlene Love"
+        }
+      },
+      {
+        "name": "This Christmas",
+        "artist": {
+          "name": "Donny Hathaway"
+        }
+      },
+      {
+        "name": "$100,000,000",
+        "artist": {
+          "name": "Don Toliver"
+        }
+      },
+      {
+        "name": "Babydoll",
+        "artist": {
+          "name": "Jamie Miller"
         }
       },
       {
@@ -248,15 +278,27 @@
         }
       },
       {
-        "name": "Snowman",
+        "name": "Ain't In LA",
         "artist": {
-          "name": "Sia"
+          "name": "ADÉLA"
         }
       },
       {
-        "name": "You're a Mean One, Mr Grinch",
+        "name": "expectations",
         "artist": {
-          "name": "Thurl Ravenscroft"
+          "name": "Olivia Rodrigo / Chappell Roan"
+        }
+      },
+      {
+        "name": "Party With The Boys",
+        "artist": {
+          "name": "Don Toliver"
+        }
+      },
+      {
+        "name": "DONCHELLA",
+        "artist": {
+          "name": "Don Toliver"
         }
       },
       {
@@ -266,9 +308,15 @@
         }
       },
       {
-        "name": "Little Saint Nick",
+        "name": "Orbiter",
         "artist": {
-          "name": "The Beach Boys"
+          "name": "Noah Kahan"
+        }
+      },
+      {
+        "name": "Are You In Love?",
+        "artist": {
+          "name": "Don Toliver"
         }
       },
       {
@@ -278,39 +326,9 @@
         }
       },
       {
-        "name": "Winter Wonderland",
-        "artist": {
-          "name": "Darlene Love"
-        }
-      },
-      {
-        "name": "Babydoll",
-        "artist": {
-          "name": "Jamie Miller"
-        }
-      },
-      {
-        "name": "Ain't In LA",
-        "artist": {
-          "name": "ADÉLA"
-        }
-      },
-      {
         "name": "take me home (4 christmas)",
         "artist": {
           "name": "Olivia Rodrigo"
-        }
-      },
-      {
-        "name": "Orbiter",
-        "artist": {
-          "name": "Noah Kahan"
-        }
-      },
-      {
-        "name": "petal",
-        "artist": {
-          "name": "Ariana Grande"
         }
       },
       {
@@ -320,9 +338,21 @@
         }
       },
       {
-        "name": "Draw You Out",
+        "name": "petal",
         "artist": {
-          "name": "Noah Kahan / The Hunger Games"
+          "name": "Ariana Grande"
+        }
+      },
+      {
+        "name": "War Hero",
+        "artist": {
+          "name": "Don Toliver"
+        }
+      },
+      {
+        "name": "Headache",
+        "artist": {
+          "name": "Don Toliver"
         }
       },
       {
@@ -332,33 +362,15 @@
         }
       },
       {
-        "name": "Burn This Shit Down",
-        "artist": {
-          "name": "Travis Scott"
-        }
-      },
-      {
-        "name": "Loser",
-        "artist": {
-          "name": "Tame Impala"
-        }
-      },
-      {
-        "name": "Phone, Keys, Wallet",
-        "artist": {
-          "name": "Lainey Wilson / John Mayer"
-        }
-      },
-      {
         "name": "Empty Words",
         "artist": {
           "name": "Corey Kent"
         }
       },
       {
-        "name": "So Good",
+        "name": "Let's Get Back",
         "artist": {
-          "name": "Jhené Aiko / Kendrick Lamar"
+          "name": "Don Toliver"
         }
       },
       {
@@ -368,15 +380,21 @@
         }
       },
       {
-        "name": "nothing",
+        "name": "So Good",
         "artist": {
-          "name": "Steve Lacy"
+          "name": "Jhené Aiko / Kendrick Lamar"
         }
       },
       {
-        "name": "Dead Fresh",
+        "name": "Loser",
         "artist": {
-          "name": "Lil Baby"
+          "name": "Tame Impala"
+        }
+      },
+      {
+        "name": "nothing",
+        "artist": {
+          "name": "Steve Lacy"
         }
       },
       {
@@ -392,21 +410,15 @@
         }
       },
       {
-        "name": "Something To Lose",
+        "name": "Burn This Shit Down",
         "artist": {
-          "name": "STELLA LEFTY / Vincent Mason"
+          "name": "Travis Scott"
         }
       },
       {
-        "name": "the feeling",
+        "name": "Draw You Out",
         "artist": {
-          "name": "Steve Lacy"
-        }
-      },
-      {
-        "name": "Cold Shoulder",
-        "artist": {
-          "name": "Drake / Don Toliver / YEBBA"
+          "name": "Noah Kahan / The Hunger Games"
         }
       },
       {
@@ -416,21 +428,21 @@
         }
       },
       {
-        "name": "oh yeah?",
+        "name": "Something To Lose",
         "artist": {
-          "name": "Steve Lacy"
+          "name": "STELLA LEFTY / Vincent Mason"
         }
       },
       {
-        "name": "Get To Drinkin'",
+        "name": "Phone, Keys, Wallet",
         "artist": {
-          "name": "Zach John King"
+          "name": "Lainey Wilson / John Mayer"
         }
       },
       {
-        "name": "OUT OF MY MIND",
+        "name": "Cold Shoulder",
         "artist": {
-          "name": "Kanye West / Ye"
+          "name": "Drake / Don Toliver / YEBBA"
         }
       },
       {
@@ -440,123 +452,45 @@
         }
       },
       {
-        "name": "Solar Eclipse",
+        "name": "I Want You",
         "artist": {
-          "name": "Drake / Don Toliver"
+          "name": "ENHYPEN"
         }
       },
       {
-        "name": "Go Easy",
-        "artist": {
-          "name": "Dua Lipa"
-        }
-      },
-      {
-        "name": "UNETHICAL",
-        "artist": {
-          "name": "Faouzia"
-        }
-      },
-      {
-        "name": "Cowgirl",
-        "artist": {
-          "name": "Shaboozey"
-        }
-      },
-      {
-        "name": "Suzuki",
-        "artist": {
-          "name": "Fuerza Regida"
-        }
-      },
-      {
-        "name": "AH HA",
-        "artist": {
-          "name": "Cardi B"
-        }
-      },
-      {
-        "name": "cigarette smoke",
-        "artist": {
-          "name": "Olivia Rodrigo"
-        }
-      },
-      {
-        "name": "Pink Blush",
-        "artist": {
-          "name": "dolly babe"
-        }
-      },
-      {
-        "name": "Run Away With Me",
-        "artist": {
-          "name": "Carly Rae Jepsen"
-        }
-      },
-      {
-        "name": "Hands Up",
-        "artist": {
-          "name": "Jelly Roll"
-        }
-      },
-      {
-        "name": "Snakeskin Boots",
-        "artist": {
-          "name": "Miranda Lambert / Ella Langley"
-        }
-      },
-      {
-        "name": "Step Into Christmas",
+        "name": "Step into Christmas",
         "artist": {
           "name": "Elton John"
-        }
-      },
-      {
-        "name": "Anytime Soon (Single Version)",
-        "artist": {
-          "name": "Jason Aldean"
-        }
-      },
-      {
-        "name": "Quebec",
-        "artist": {
-          "name": "Drake"
-        }
-      },
-      {
-        "name": "Worth Your Wild",
-        "artist": {
-          "name": "Russell Dickerson"
-        }
-      },
-      {
-        "name": "Just A Woman",
-        "artist": {
-          "name": "Lainey Wilson"
-        }
-      },
-      {
-        "name": "My Moon My Man (Amazon Music Original - Live at the 2026 Canadian Songwriters Hall of Fame)",
-        "artist": {
-          "name": "FINNEAS"
-        }
-      },
-      {
-        "name": "String By",
-        "artist": {
-          "name": "Mack Geiger"
-        }
-      },
-      {
-        "name": "Bet On That",
-        "artist": {
-          "name": "Blake Whiten"
         }
       },
       {
         "name": "brand new chanel$",
         "artist": {
           "name": "Slayyyter"
+        }
+      },
+      {
+        "name": "Solar Eclipse",
+        "artist": {
+          "name": "Drake / Don Toliver"
+        }
+      },
+      {
+        "name": "Get To Drinkin'",
+        "artist": {
+          "name": "Zach John King"
+        }
+      },
+      {
+        "name": "oh yeah?",
+        "artist": {
+          "name": "Steve Lacy"
+        }
+      },
+      {
+        "name": "My Moon My Man (Amazon Music Original - Live at the 2026 Canadian Songwriters Hall of Fame)",
+        "artist": {
+          "name": "FINNEAS"
         }
       }
     ]
